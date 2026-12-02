@@ -1,0 +1,4 @@
+interface:
+  display_name: "Missão Primeiro Projeto"
+  short_description: "Encontre clientes locais e prepare a prospecção"
+  default_prompt: "Use $missao-primeiro-projeto para pesquisar potenciais clientes na minha região e entregar uma lista priorizada com abordagens personalizadas."
